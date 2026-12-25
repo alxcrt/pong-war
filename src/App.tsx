@@ -45,6 +45,12 @@ function App() {
       {/* <div className="mt-4 text-2xl font-bold">
         White: {scores.white} | Black: {scores.black}
       </div> */}
+      <p className="mt-6 text-sm text-neutral-500">
+        Made by{" "}
+        <a className="underline" href="https://alexcretu.com">
+          Alex Cretu
+        </a>
+      </p>
     </main>
   );
 }
