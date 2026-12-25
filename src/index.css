@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
-/* 600px board plus its border, smaller when the screen is. 6rem is the credit line and padding. */
+/* 600px board plus its border, smaller when the screen is. 4.75rem is the credit line and padding. */
 .board {
-  width: min(604px, 100%, 100svh - 6rem);
+  width: min(604px, 100%, 100svh - 4.75rem);
 }
 
 /* p5 writes a fixed 600px size inline on the canvas. */

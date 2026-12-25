@@ -3,7 +3,8 @@ import { expect, test } from "@playwright/test";
 const screens = [
   { name: "iPhone", width: 390, height: 664, board: 354 },
   { name: "small iPhone", width: 320, height: 568, board: 284 },
-  { name: "iPhone on its side", width: 844, height: 340, board: 240 },
+  { name: "iPhone on its side", width: 844, height: 340, board: 260 },
+  { name: "short laptop window", width: 1366, height: 680, board: 600 },
   { name: "desktop", width: 1440, height: 900, board: 600 },
 ];
 
