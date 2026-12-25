@@ -37,10 +37,10 @@ function App() {
 
   // return <div ref={canvasRef} className=""></div>;
   return (
-    <main className="w-full h-screen flex flex-col items-center justify-center bg-neutral-100">
+    <main className="w-full h-svh p-4 flex flex-col items-center justify-center bg-neutral-100">
       <div
         ref={canvasRef}
-        className="shadow-md border-2 border-neutral-200"
+        className="board shadow-md border-2 border-neutral-200"
       ></div>
       {/* <div className="mt-4 text-2xl font-bold">
         White: {scores.white} | Black: {scores.black}
